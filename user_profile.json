@@ -1,0 +1,96 @@
+{
+  "name": "Utkarsh Nema",
+  "email": "utkarshnema9@gmail.com",
+  "phone": "+91 8962656636",
+  "linkedin": "linkedin.com/in/utkarsh-nema-976584179",
+  "location": "India",
+  "target_cities": ["Bangalore", "Hyderabad", "Pune", "Mumbai"],
+  "target_roles": [
+    "Quality Engineer",
+    "Automation Engineer",
+    "Power BI Analyst",
+    "QA Automation Engineer",
+    "Test Automation Engineer",
+    "SDET",
+    "Software Quality Engineer",
+    "QA Lead"
+  ],
+  "years_experience": 6.8,
+  "core_skills": {
+    "testing": [
+      "Manual Testing",
+      "Test Planning & Design",
+      "Defect Management",
+      "Regression Testing",
+      "Automation Testing",
+      "Selenium",
+      "Postman",
+      "Pytest",
+      "Test Complete",
+      "SIT",
+      "UAT"
+    ],
+    "programming": [
+      "Python",
+      "JavaScript",
+      "PHP"
+    ],
+    "data_reporting": [
+      "SQL",
+      "Database Testing",
+      "Report Testing",
+      "Power BI",
+      "Qlik Sense",
+      "Denodo",
+      "SAP HANA",
+      "Synapse",
+      "Microsoft Fabric"
+    ],
+    "tools_practices": [
+      "Azure DevOps",
+      "Jira",
+      "Git/GitHub",
+      "Agile/Scrum",
+      "TaaS Client",
+      "Azure Pipelines"
+    ],
+    "ai_emerging": [
+      "GitHub Copilot",
+      "Gemini",
+      "GPT-4",
+      "Prompt Engineering",
+      "AI-Assisted Test Case Generation",
+      "AI-Assisted Script Generation"
+    ],
+    "learning": [
+      "Cypress",
+      "Jenkins",
+      "GitHub Actions",
+      "API Automation with Rest Assured",
+      "Performance Testing (JMeter, k6)",
+      "Playwright"
+    ]
+  },
+  "certifications": [
+    "SQL Certificate — Skill Nation",
+    "Data Analytics Workshop — Techtip24 (Power BI)",
+    "SQL Using AI Workshop — AI for Techies",
+    "Generative AI & AI Agents in Software Testing — Rahul Shetty, 2025"
+  ],
+  "key_achievements": [
+    "Executed 150+ test scripts, identified 30 critical bugs, improved performance 25%",
+    "Maintained Selenium regression suites, cut manual testing 60% per release",
+    "Improved defect detection 30%, sustained 95% test coverage",
+    "Standardized 150+ test cases in Azure DevOps, increased coverage 40%",
+    "Led SIT/UAT with 15+ stakeholders, lifted user satisfaction 40%",
+    "Cut test case creation time 40% through documentation standardization"
+  ],
+  "preferences": {
+    "remote_ok": true,
+    "hybrid_ok": true,
+    "onsite_ok": true,
+    "min_salary_inr": 1500000,
+    "notice_period_days": 30,
+    "visa_sponsorship_needed": false
+  }
+}

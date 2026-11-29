@@ -1,0 +1,29 @@
+# JobHunter AI Requirements
+# Core
+anthropic>=0.25.0
+requests>=2.31.0
+feedparser>=6.0.10
+python-dotenv>=1.0.0
+
+# Email
+# (smtplib is built-in)
+
+# Slack
+# (requests already included)
+
+# Notion
+# (requests already included)
+
+# PDF processing (for resume parsing)
+pdfplumber>=0.10.3
+pypdf>=3.15.0
+
+# Scheduling
+schedule>=1.2.0
+
+# Optional: for better text extraction
+# pdftotext (system package: poppler-utils)
+
+# Development
+pytest>=7.4.0
+black>=23.0.0

@@ -66,9 +66,9 @@
   "schedule_time": "08:00",
   "timezone": "Asia/Kolkata",
   "notification_channels": {
-    "email": false,
+    "email": true,
     "slack": false,
     "notion": false,
     "file": true
-  }
+}
 }
